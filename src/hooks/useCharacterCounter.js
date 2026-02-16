@@ -1,9 +1,6 @@
 import { useState, useEffect } from 'react';
 
-/**
- * @param {Number} maxCharacters - Maximum character limit (default: 50)
- * @returns {Object} - Contains text, setText, characterCount, remainingCharacters, and isWarning
- */
+
 export const useCharacterCounter = (maxCharacters = 50) => {
   const [text, setText] = useState('');
   const [characterCount, setCharacterCount] = useState(0);

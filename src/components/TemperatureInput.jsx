@@ -1,11 +1,4 @@
-/**
- * TemperatureInput Component
- * Displays temperature input fields
- * @param {Number} celsius - Celsius value
- * @param {Number} fahrenheit - Fahrenheit value
- * @param {Function} onCelsiusChange - Handler for Celsius input
- * @param {Function} onFahrenheitChange - Handler for Fahrenheit input
- */
+
 export const TemperatureInput = ({
   celsius,
   fahrenheit,

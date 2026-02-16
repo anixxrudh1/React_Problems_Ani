@@ -1,8 +1,4 @@
-/**
- * ProductList Component
- * Displays a list of products with their details
- * @param {Array} products - Array of product objects
- */
+
 export const ProductList = ({ products }) => {
   return (
     <div className="product-list">

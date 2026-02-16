@@ -1,9 +1,4 @@
-/**
- * MessageHistory Component
- * Displays the history of messages
- * @param {Array} messages - Array of messages
- * @param {Object} historyRef - Reference to message history
- */
+
 export const MessageHistory = ({ messages, historyRef }) => {
   return (
     <div className="message-history">

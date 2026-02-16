@@ -1,8 +1,6 @@
 import { useState, useEffect } from 'react';
 
-/**
- * @returns {Object} - Contains celsius, fahrenheit, and handlers for temperature conversion
- */
+
 export const useTemperatureConverter = () => {
   const [celsius, setCelsius] = useState('');
   const [fahrenheit, setFahrenheit] = useState('');
