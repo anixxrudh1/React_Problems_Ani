@@ -1,0 +1,50 @@
+/* Temperature Converter Styles */
+
+.converter-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.converter-container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: #000;
+}
+
+.temperature-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.input-group label {
+  font-size: 0.95rem;
+  color: #000;
+  font-weight: normal;
+  min-width: 80px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 0.95rem;
+  border: 1px solid #999;
+  border-radius: 3px;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  color: #000;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #333;
+}
